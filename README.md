@@ -42,10 +42,10 @@
 
 <p align="center">
   <a href="https://github.com/fermdev/accio-dashboard">
-    <img src="https://github-readme-stats-git-masterorg-github-readme-stats-team.vercel.app/api/pin/?username=fermdev&repo=accio-dashboard&theme=buefy" alt="accio-dashboard" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=fermdev&repo=accio-dashboard&theme=buefy" alt="accio-dashboard" />
   </a>
   <a href="https://github.com/fermdev/x-hooks">
-    <img src="https://github-readme-stats-git-masterorg-github-readme-stats-team.vercel.app/api/pin/?username=fermdev&repo=x-hooks&theme=buefy" alt="x-hooks" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=fermdev&repo=x-hooks&theme=buefy" alt="x-hooks" />
   </a>
 </p>
 
