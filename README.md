@@ -40,14 +40,8 @@
 
 #### Top Repositories
 
-<p align="center">
-  <a href="https://github.com/fermdev/accio-dashboard">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=fermdev&repo=accio-dashboard&theme=buefy" alt="accio-dashboard" />
-  </a>
-  <a href="https://github.com/fermdev/x-hooks">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=fermdev&repo=x-hooks&theme=buefy" alt="x-hooks" />
-  </a>
-</p>
+- 📊 [accio-dashboard](https://github.com/fermdev/accio-dashboard) — Access Protocol ecosystem dashboard on Solana
+- 🪝 [x-hooks](https://github.com/fermdev/x-hooks) — 50 hook templates for X posts, with Indonesian variants
 
 ---
 
